@@ -16,3 +16,16 @@ bin-release/
 # Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
 # should NOT be excluded as they contain compiler settings and other important
 # information for Eclipse / Flash Builder.
+
+# VTG runtime data / secrets
+data/config.json
+data/config.json.bak
+data/config.json.tmp
+data/web_token.json
+data/web_token.json.bak
+data/vk_profile/
+data/*.vault
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/

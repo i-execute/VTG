@@ -1,0 +1,19 @@
+[project]
+name = "vtg"
+version = "0.1.0"
+description = "VK <-> Telegram bridge (goygram + vkover)"
+requires-python = ">=3.13"
+dependencies = [
+    "goygram",
+    "vkover",
+]
+
+[project.scripts]
+vtg = "vtg.__main__:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["vtg"]

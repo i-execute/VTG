@@ -1,0 +1,30 @@
+{
+  "api_id": "<REDACTED>",
+  "api_hash": "<REDACTED>",
+  "bridge_group": "<telegram_bridge_group_id>",
+  "owner_id": "<telegram_user_id>",
+  "vk_profile_dir": "/path/to/vk_profile",
+  "started_at": 0,
+  "topics": {},
+  "linked": {
+    "<vk_peer_id>": 0
+  },
+  "msg_map": {
+    "<tg_msg_id>": 0
+  },
+  "msg_map_vk": {
+    "<vk_msg_id>": 0
+  },
+  "tg_cmid_map": {
+    "<tg_msg_id>": [
+      0,
+      0
+    ]
+  },
+  "cmid_map": {
+    "<cmid>": 0
+  },
+  "vk_pts": 0,
+  "_note": "real file also has last_tg_<peer_id> keys per linked peer; values are last bridged tg message ids",
+  "last_tg_<peer_id>": 0
+}
